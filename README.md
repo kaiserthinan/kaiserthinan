@@ -1,5 +1,5 @@
 ## salut
-# 👋 Salut, moi c'est [ABDOUL MANAF TCHAOU/KAISER THINAN] !
+# 👋 Salut, moi c'est ABDOUL MANAF TCHAOU/KAISER THINAN !
 
 Un  Développeur Web Fullstack passionné par la création d'applications performantes et l'apprentissage de nouvelles technologies.
 
